@@ -1,0 +1,50 @@
+---
+title: "Untitled"
+format: html
+editor: visual
+---
+
+```{r}
+setwd("C:\\Users\\talnb\\OneDrive\\מסמכים\\tirgul_bohan")
+```
+
+```{r}
+
+```
+
+```{r}
+getwd()
+list.files()
+```
+
+# quarto is cool!
+
+```{r}
+getwd()
+## quarto!!
+
+```
+
+## [quarto is cool!]{.underline}
+
+```{r}
+#| eval: false
+#| include: false
+
+
+dotchart(mtcars$mpg,labels=row.names(mtcars),cex=.7,
+          main="Gas Milage for Car Models", 
+          xlab="Miles Per Gallon")
+```
+
+*tal* **butyr** `45243242` [google](https://www.google.com/)
+
+```{r}
+#| eval: false
+43432423
+```
+
+```{r}
+
+getwd()
+```
